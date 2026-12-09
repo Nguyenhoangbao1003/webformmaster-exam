@@ -1,0 +1,96 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="webformmaster_exam.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+     
+</head>
+  
+<body>
+    <form id="form1" runat="server">
+
+        <header class="header">
+            <div class="nav-container">
+                <a href="trangchu.aspx" class="logo">
+                    VéXeKhách
+                </a>
+
+                <ul class="nav-menu">
+                    <li>
+                        <asp:HyperLink ID="lnkTrangChu" runat="server" NavigateUrl="~/trangchu.aspx">
+                            Trang chủ
+                        </asp:HyperLink>
+                    </li>
+                    <li>
+                        <asp:HyperLink ID="lnkLichTrinh" runat="server" NavigateUrl="~/LichTrinh.aspx">
+                            Lịch trình
+                        </asp:HyperLink>
+                    </li>
+                    <li>
+                        <asp:HyperLink ID="lnkTraCuuVe" runat="server" NavigateUrl="~/TraCuuVe.aspx">
+                            Tra cứu vé
+                        </asp:HyperLink>
+                    </li>
+                    <li>
+                        <asp:HyperLink ID="lnkLienHe" runat="server" NavigateUrl="~/LienHe.aspx">
+                            Liên hệ
+                        </asp:HyperLink>
+                    </li>
+
+                    <!-- Chưa đăng nhập -->
+                    <asp:PlaceHolder ID="phChuaDangNhap" runat="server">
+                        <li>
+                            <asp:HyperLink ID="lnkDangNhap" runat="server" NavigateUrl="~/DangNhap.aspx">
+                                Đăng nhập
+                            </asp:HyperLink>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="lnkDangKy" runat="server" NavigateUrl="~/DangKy.aspx">
+                                Đăng Ký
+                            </asp:HyperLink>
+                        </li>
+                    </asp:PlaceHolder>
+
+                    <!-- Đã đăng nhập -->
+                    <asp:PlaceHolder
+                        ID="phDaDangNhap"
+                        runat="server"
+                        Visible="false">
+
+                        <li>
+                            <asp:Label
+                                ID="lblXinChao"
+                                runat="server" />
+                        </li>
+
+                        <li>
+                            <asp:HyperLink
+                                ID="lnkTaiKhoan"
+                                runat="server"
+                                NavigateUrl="~/TaiKhoan.aspx">
+                                Tài khoản
+                            </asp:HyperLink>
+                        </li>
+                    </asp:PlaceHolder>
+                </ul>
+            </div>
+        </header>
+
+     
+        <main class="main-content">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </main>
+
+     
+        <footer class="footer">
+            © 2026 VéXeKhách 
+        </footer>
+    </form>
+</body>
+</html>
