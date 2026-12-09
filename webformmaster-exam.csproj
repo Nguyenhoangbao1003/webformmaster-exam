@@ -74,10 +74,8 @@
     <Content Include="App_Data\VeXeKhach_log.ldf">
       <DependentUpon>VeXeKhach.mdf</DependentUpon>
     </Content>
-    <Content Include="ban_ve_xe_khach_sqlserver.sql" />
     <Content Include="DangKy.aspx" />
     <Content Include="DangNhap.aspx" />
-    <Content Include="database.sql" />
     <Content Include="DatVe.aspx" />
     <Content Include="Global.asax" />
     <Content Include="imgs\banner.jpg" />
